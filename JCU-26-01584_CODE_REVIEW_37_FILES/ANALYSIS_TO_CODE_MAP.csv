@@ -1,0 +1,45 @@
+item,sample size,distributed source,entry point,historical output basename,coverage note
+Cohort,,src/phase2_data.py,main / closest,analysis.pkl,Historical Echo 1.0; author-confirmed input equality against Echo 1.0.1; no independent model execution
+Index Echo,,src/phase2_data.py,main / closest,analysis.pkl,Source linkage reviewed; no independent model execution
+BMI and NT-proBNP linkage,,src/phase2_data.py,main / closest,analysis.pkl,Source linkage reviewed; no independent model execution
+Table S2,,src/phase2_data.py,main / closest,analysis.pkl,Source linkage reviewed; no independent model execution
+Primary E/e′,1808 / 2598 / 1557,make_phase2.py,main / fit_marker,primary_model_results.csv; primary_effect_contrasts.csv,Source linkage reviewed; no independent model execution
+Primary TR velocity,1808 / 2598 / 1557,make_phase2.py,main / fit_marker,primary_model_results.csv; primary_effect_contrasts.csv,Source linkage reviewed; no independent model execution
+Primary raw LA volume,1808 / 2598 / 1557,make_phase2.py,main / fit_marker,primary_model_results.csv; primary_effect_contrasts.csv,Source linkage reviewed; no independent model execution
+RCS,1808 / 2598 / 1557,make_phase2.py,main / fit_marker,primary_model_results.csv; primary_effect_contrasts.csv,Source linkage reviewed; no independent model execution
+Joint Wald test,1808 / 2598 / 1557,make_phase2.py,main / fit_marker,primary_model_results.csv; primary_effect_contrasts.csv,Source linkage reviewed; no independent model execution
+HC3,1808 / 2598 / 1557,make_phase2.py,main / fit_marker,primary_model_results.csv; primary_effect_contrasts.csv,Source linkage reviewed; no independent model execution
+FDR,1808 / 2598 / 1557,make_phase2.py,main / fit_marker,primary_model_results.csv; primary_effect_contrasts.csv,Source linkage reviewed; no independent model execution
+Phenotype contrasts,1808 / 2598 / 1557,make_phase2.py,main / fit_marker,primary_model_results.csv; primary_effect_contrasts.csv,Source linkage reviewed; no independent model execution
+Table 2,1808 / 2598 / 1557,make_phase2.py,main / fit_marker,primary_model_results.csv; primary_effect_contrasts.csv,Source linkage reviewed; no independent model execution
+Table 3,1808 / 2598 / 1557,make_phase2.py,main / fit_marker,primary_model_results.csv; primary_effect_contrasts.csv,Source linkage reviewed; no independent model execution
+Table 1,3088,make_phase2.py,main,table1_baseline.csv,Source linkage reviewed; no independent model execution
+Table S1,,src/feasibility.py,main,data_dictionary.csv,Source linkage reviewed; no independent model execution
+Table S3,,make_phase2.py; historical/r1_limited_validation.py,matrix / lineage,phase2_complete_case_matrix.csv; R1 aggregate outputs,Source linkage reviewed; no independent model execution
+Table S15,,make_phase2.py; historical/r1_limited_validation.py,matrix / lineage,phase2_complete_case_matrix.csv; R1 aggregate outputs,Source linkage reviewed; no independent model execution
+Table S4,,make_phase3.py,main / smd_cont / smd_bin,eeprime_selection_audit.csv,Source linkage reviewed; no independent model execution
+Figure S3,,make_phase3.py,main / smd_cont / smd_bin,eeprime_selection_audit.csv,Source linkage reviewed; no independent model execution
+Table S5,,make_phase2.py; make_phase3.py,main,timing_sensitivity.csv; supp_timing_windows.png,Source linkage reviewed; no independent model execution
+Figure S2,,make_phase2.py; make_phase3.py,main,timing_sensitivity.csv; supp_timing_windows.png,Source linkage reviewed; no independent model execution
+Table S6,,make_phase2.py,main,bmi_range_sensitivity.csv,Source linkage reviewed; no independent model execution
+Table S7,,make_phase3.py,main,AF-stratum and three-way interaction outputs,Source linkage reviewed; no independent model execution
+Figure S4,,make_phase3.py,main,AF-stratum and three-way interaction outputs,Source linkage reviewed; no independent model execution
+Table S8,,make_phase2.py,main,secondary_interactions.csv,Source linkage reviewed; no independent model execution
+Table S9,,make_phase2.py,main,bmi_measurement_sensitivity.csv,Source linkage reviewed; no independent model execution
+Figure S8,,make_phase2.py,main,bmi_measurement_sensitivity.csv,Source linkage reviewed; no independent model execution
+Table S10,,make_phase3.py,main,calendar_era_audit.csv,Source linkage reviewed; no independent model execution
+Figure S5,,make_phase3.py,main,calendar_era_audit.csv,Source linkage reviewed; no independent model execution
+Table S11,,make_phase3.py,main,la_volume_influence_models.csv,Source linkage reviewed; no independent model execution
+Figure S6,,make_phase3.py,main,la_volume_influence_models.csv,Source linkage reviewed; no independent model execution
+Table S12,2571,make_phase3.py,main / pred_cv,incremental_echo_prediction.csv,Source linkage reviewed; no independent model execution
+Table S13,1055 / 932,make_phase2.py; make_phase3.py,crossfit / main,discordance_validation_metrics.csv; discordance_reliability.csv,Source linkage reviewed; no independent model execution
+Figure S7,1055 / 932,make_phase2.py; make_phase3.py,crossfit / main,discordance_validation_metrics.csv; discordance_reliability.csv,Source linkage reviewed; no independent model execution
+Figure S9,1055 / 932,make_phase2.py; make_phase3.py,crossfit / main,discordance_validation_metrics.csv; discordance_reliability.csv,Source linkage reviewed; no independent model execution
+Table S14,907,run_common_sample.py; historical/build_phase15.py,module / make_phase2.fit_marker,Supplementary_Table_Common_Sample.csv,Source linkage reviewed; no independent model execution
+Table S16,1749,historical/r1_limited_validation.py,main / fit_ee,HISTORICAL_EF_SENSITIVITY_RESULTS.csv,Source linkage reviewed; no independent model execution
+Direct post hoc contrast,1808,historical/r1_limited_validation.py,main / design_delta / contrast,BMI35_VS25_BETWEEN_PHENOTYPE_CONTRAST.csv,Source linkage reviewed; no independent model execution
+Figure 1,,historical/figure1_generator_R2_3.py,generator,Figure_1_R2_3 exports,Source linkage reviewed; no independent model execution
+Figure 2,,make_phase2.py,main,historical figures folder,Source linkage reviewed; no independent model execution
+Figure 3,,make_phase2.py,main,historical figures folder,Source linkage reviewed; no independent model execution
+Figure S1,,make_phase2.py,main, .pdf,Source linkage reviewed; no independent model execution
+Graphical abstract,,figures/graphical_abstract_source.svg,programmatic SVG production,V4 graphical abstract,Source linkage reviewed; no independent model execution

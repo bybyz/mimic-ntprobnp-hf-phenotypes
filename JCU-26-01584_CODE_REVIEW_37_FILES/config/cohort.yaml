@@ -1,0 +1,14 @@
+adult_age_min: 18
+hf_icd_prefixes:
+  icd9: ['428']
+  icd10: ['I50']
+ef_phenotypes:
+  HFrEF: {max_inclusive: 40}
+  HFmrEF: {min_exclusive: 40, max_exclusive: 50}
+  HFpEF: {min_inclusive: 50}
+qc_flags:
+  height_cm: [120, 220]
+  weight_kg: [30, 300]
+  bmi_kg_m2: [10, 80]
+  lvef_percent: [5, 90]
+strict_hfpef_cutoffs: null  # not set in phase 1; requires sourced clinical decisions

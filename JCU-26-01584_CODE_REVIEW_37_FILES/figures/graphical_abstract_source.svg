@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2160" height="1215" viewBox="0 0 2160 1215">
+<rect width="2160" height="1215" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif}.navy{fill:#17324D}.gray{fill:#566573}</style>
+<text x="1080" y="105" text-anchor="middle" class="navy" font-size="58" font-weight="700">BMI–NT-proBNP associations across HF phenotypes</text>
+<text x="1080" y="165" text-anchor="middle" class="gray" font-size="32">Retrospective MIMIC-IV + MIMIC-IV-Echo analysis</text>
+<rect x="108" y="220" width="1944" height="180" rx="30" fill="#F4F7F9" stroke="#B7C5CE" stroke-width="5"/>
+<text x="1080" y="295" text-anchor="middle" class="navy" font-size="43" font-weight="700">3,088 hospitalized patients with diagnosis-defined HF</text>
+<text x="1080" y="355" text-anchor="middle" class="gray" font-size="31">HFpEF n=1,901  |  HFrEF n=1,187  |  Primary E/e′ complete cases n=1,808</text>
+<text x="1080" y="475" text-anchor="middle" class="navy" font-size="38" font-weight="700">Exploratory, post hoc model-based contrast: BMI 35 vs 25 kg/m²</text>
+<rect x="150" y="520" width="820" height="260" rx="35" fill="#EAF4FA" stroke="#1876B5" stroke-width="8"/>
+<text x="560" y="590" text-anchor="middle" fill="#1876B5" font-size="46" font-weight="700">HFpEF</text>
+<text x="560" y="680" text-anchor="middle" fill="#1876B5" font-size="72" font-weight="700">50.8% lower</text>
+<text x="560" y="745" text-anchor="middle" class="gray" font-size="31">95% CI: 41.4%–58.7% lower</text>
+<rect x="1190" y="520" width="820" height="260" rx="35" fill="#FCF0E8" stroke="#D95F02" stroke-width="8"/>
+<text x="1600" y="590" text-anchor="middle" fill="#D95F02" font-size="46" font-weight="700">HFrEF</text>
+<text x="1600" y="680" text-anchor="middle" fill="#D95F02" font-size="72" font-weight="700">31.2% lower</text>
+<text x="1600" y="745" text-anchor="middle" class="gray" font-size="31">95% CI: 14.4%–44.7% lower</text>
+<text x="1080" y="860" text-anchor="middle" class="navy" font-size="42" font-weight="700">Primary global BMI × HF phenotype spline interaction: P=0.0012</text>
+<rect x="108" y="930" width="1944" height="190" rx="30" fill="#FFF8E8" stroke="#D8B365" stroke-width="5"/>
+<text x="1080" y="1005" text-anchor="middle" class="navy" font-size="39" font-weight="700">Interpret NT-proBNP with BMI, EF phenotype, and echocardiographic context</text>
+<text x="1080" y="1075" text-anchor="middle" class="gray" font-size="30">Observational conditional associations; no validated BMI-specific diagnostic threshold</text>
+</svg>

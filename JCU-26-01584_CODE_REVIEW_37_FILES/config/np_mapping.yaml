@@ -1,0 +1,9 @@
+NT_proBNP:
+  itemid: 50963
+  actual_label: NTproBNP
+  fluid: Blood
+  category: Chemistry
+  observed_unit: pg/mL
+BNP:
+  availability: unavailable
+pooling: prohibited_in_phase_1

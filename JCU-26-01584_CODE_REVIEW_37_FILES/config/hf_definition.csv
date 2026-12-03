@@ -1,0 +1,3 @@
+code,version,description,include,notes
+428*,9,Heart failure ICD-9-CM family,1,Prefix match after removing decimal
+I50*,10,Heart failure ICD-10-CM family,1,Prefix match after removing decimal and uppercasing

@@ -1,0 +1,6 @@
+hours: [24, 48, 72, 168]
+np_selection: closest_to_index_echo
+np_tie_break: prefer_pre_echo
+weight_selection: closest_to_index_echo
+recommended_primary_hours: 72
+recommended_sensitivity_hours: [24, 48]

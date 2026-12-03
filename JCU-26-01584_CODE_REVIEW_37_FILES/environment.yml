@@ -1,0 +1,14 @@
+name: mimic-np-echo
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - statsmodels
+  - scikit-learn
+  - matplotlib
+  - pyyaml
+  - patsy
+  - pillow
+  - reportlab

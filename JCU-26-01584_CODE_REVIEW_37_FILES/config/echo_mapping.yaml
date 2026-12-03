@@ -1,0 +1,15 @@
+lvef:
+  hierarchy: [biplane_lvef, lvef_3d, lvef]
+  range_rule: midpoint_when_valid_lower_and_upper
+filling_atrial:
+  ee_ratio: [mean_E_to_eprime, e_e_prime]
+  lavi: derived_la_vol_divided_by_body_surface_area
+pulmonary_rv:
+  tr_velocity: tr_velocity
+  rvsp_pasp: unavailable
+  tapse: tapse
+structural:
+  lvmi: unavailable
+notes:
+  - tr_mmhg is TR pressure gradient and is not relabeled as PASP/RVSP.
+  - inf_lat_thickness is not silently relabeled as posterior wall thickness.
